@@ -85,7 +85,7 @@ const paste = async (req, res) => {
         message: "Id not found",
       });
     }
-    
+
     res.status(200).json({
       status: true,
       data: find,
@@ -99,4 +99,15 @@ const paste = async (req, res) => {
   }
 };
 
-module.exports = { createPaste, getPaste, paste };
+/* ---------- UI ---------- */
+const UIpaste = async (req, res) => {
+  const paste = await Init.findById(req.params.id);
+  if (!paste) return res.status(404).send("Paste not found");
+  res.render("view", { paste });
+};
+
+const UIcreatePage = (req, res) => {
+  res.render("create");
+};
+
+module.exports = { createPaste, getPaste, paste, UIpaste, UIcreatePage };

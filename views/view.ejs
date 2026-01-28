@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Paste</title>
+    <style>
+        body {
+            background: #020617;
+            color: white;
+            font-family: monospace;
+        }
+
+        pre {
+            background: #0f172a;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="/p/:id" method="GET">
+        <h2>Paste</h2>
+        <pre><%= paste.content %></pre>
+    </form>
+</body>
+
+</html>

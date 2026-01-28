@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PasteBin</title>
+  <style>
+    body { background:#0f172a; color:white; font-family:Arial; }
+    textarea { width:100%; height:200px; }
+    button { padding:10px; width:100%; }
+  </style>
+</head>
+<body>
+  <h2>Create Paste</h2>
+
+  <form action="/api/pastes" method="POST">
+    <textarea name="content" required></textarea>
+    <button>Create</button>
+  </form>
+</body>
+</html>
